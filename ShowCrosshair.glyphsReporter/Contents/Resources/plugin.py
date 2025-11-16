@@ -32,7 +32,8 @@ class ShowCrosshair(ReporterPlugin):
 			'es': u'cruz',
 			'fr': u'réticule',
 			'jp': u'カーソル照準',
-			'zh': u'✨准星线',
+			'zh-Hans': u'✨准星线',
+			'zh-Hant': u'準星線',
 		})
 
 		Glyphs.registerDefault("com.mekkablue.ShowCrosshair.alwaysCrosshair", 1)
@@ -69,7 +70,8 @@ class ShowCrosshair(ReporterPlugin):
 			'es': "Solo al arrastrar",
 			'fr': "Uniquement pendant le glissement",
 			'jp': "ドラッグ中のみ表示",
-			'zh': "仅在拖动时显示",
+			'zh-Hans': "仅在拖动时显示",
+			'zh-Hant': "僅在拖曳時顯示",
 		}
 		menu = NSMenuItem.alloc().initWithTitle_action_keyEquivalent_(Glyphs.localize(onlyWhileDraggingOption), self.toggleUniversalCrosshair, "")
 		if Glyphs.defaults["com.mekkablue.ShowCrosshair.alwaysCrosshair"] is False:
@@ -82,7 +84,8 @@ class ShowCrosshair(ReporterPlugin):
 			'es': "Mostrar grosores",
 			'fr': "Afficher les épaisseurs",
 			'jp': "縦横の太さを表示",
-			'zh': "显示纵横坐标差",
+			'zh-Hans': "显示纵横坐标差",
+			'zh-Hant': "顯示厚度",
 		}
 		menu = NSMenuItem.alloc().initWithTitle_action_keyEquivalent_(Glyphs.localize(thicknessOption), self.toggleShowThickness, "")
 		if Glyphs.defaults["com.mekkablue.ShowCrosshair.showThickness"]:
@@ -98,7 +101,8 @@ class ShowCrosshair(ReporterPlugin):
 			'es': "Mostrar coordinados",
 			'fr': "Afficher les coordonnées",
 			'jp': "カーソル座標の表示位置",
-			'zh': "在左下角显示坐标值",
+			'zh-Hans': "在左下角显示坐标值",
+			'zh-Hant': "座標顯示位置",
 		}
 		menu = NSMenuItem.alloc().initWithTitle_action_keyEquivalent_(Glyphs.localize(coordinatePlacesTitle), None, "")
 		menu.setEnabled_(False)
@@ -110,7 +114,8 @@ class ShowCrosshair(ReporterPlugin):
 			'es': "Abajo a la izquierda",
 			'fr': "En bas à gauche",
 			'jp': "左下",
-			'zh': "左下角",
+			'zh-Hans': "左下角",
+			'zh-Hant': "左下角",
 		}
 		menu = NSMenuItem.alloc().initWithTitle_action_keyEquivalent_(Glyphs.localize(bottomleftTitle), self.toggleShowCoordinates0, "")
 		if Glyphs.defaults["com.mekkablue.ShowCrosshair.showCoordinates"] == 0:
@@ -125,7 +130,8 @@ class ShowCrosshair(ReporterPlugin):
 			'es': "Arriba a la izquierda",
 			'fr': "En haut à gauche",
 			'jp': "左上",
-			'zh': "左上角",
+			'zh-Hans': "左上角",
+			'zh-Hant': "左上角",
 		}
 		menu = NSMenuItem.alloc().initWithTitle_action_keyEquivalent_(Glyphs.localize(topleftTitle), self.toggleShowCoordinates1, "")
 		if Glyphs.defaults["com.mekkablue.ShowCrosshair.showCoordinates"] == 1:
@@ -140,7 +146,8 @@ class ShowCrosshair(ReporterPlugin):
 			'es': "A lo largo de las líneas del eje",
 			'fr': "Le long des lignes d'axe",
 			'jp': "軸線の脇",
-			'zh': "沿轴线",
+			'zh-Hans': "沿轴线",
+			'zh-Hant': "沿軸線",
 		}
 		menu = NSMenuItem.alloc().initWithTitle_action_keyEquivalent_(Glyphs.localize(alongAxisTitle), self.toggleShowCoordinates2, "")
 		if Glyphs.defaults["com.mekkablue.ShowCrosshair.showCoordinates"] == 2:
@@ -155,7 +162,8 @@ class ShowCrosshair(ReporterPlugin):
 			'es': "Junto al cursor",
 			'fr': "À côté du curseur",
 			'jp': "カーソルの脇",
-			'zh': "光标旁边",
+			'zh-Hans': "光标旁边",
+			'zh-Hant': "游標旁邊",
 		}
 		menu = NSMenuItem.alloc().initWithTitle_action_keyEquivalent_(Glyphs.localize(nextToCursorTitle), self.toggleShowCoordinates3, "")
 		if Glyphs.defaults["com.mekkablue.ShowCrosshair.showCoordinates"] == 3:
@@ -173,7 +181,8 @@ class ShowCrosshair(ReporterPlugin):
 			'es': "Tamaño de números",
 			'fr': "Taille des chiffres",
 			'jp': "数字サイズ",
-			'zh': "数字大小",
+			'zh-Hans': "数字大小",
+			'zh-Hant': "數字大小",
 		}
 		menu = NSMenuItem.alloc().initWithTitle_action_keyEquivalent_(Glyphs.localize(textSizesTitle), None, "")
 		menu.setEnabled_(False)
@@ -231,7 +240,8 @@ class ShowCrosshair(ReporterPlugin):
 			'es': u'Ajustes de la cruz',
 			'fr': u'Paramètres du réticule',
 			'jp': u'カーソル照準設定',
-			'zh': u'✨准星线设置',
+			'zh-Hans': u'✨准星线设置',
+			'zh-Hant': u'準星線設定',
 		}))
 		subMenu = NSMenu.alloc().init()
 
